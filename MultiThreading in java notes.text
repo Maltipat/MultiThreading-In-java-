@@ -1,0 +1,10 @@
+what is Thread?
+A thread is the smallest unit of exceution in a program.It represent an independent path of execution that can run concurrently with other threads with in the same application.
+
+let's see the real world example--> Think of a resturent kitchen with multiple chef's working simultaneously on different order-each chef is like a thread.
+
+why we use Threads?
+*Better Performance: Utilize CPU more efficiently by doing multiple task simultaneously .
+*Reponsiveness: Keep UI responsive while performing background tasks.
+*Resource sharing : Threads share the same memory space, making communication easier.
+Parallel Pocessing : Execute multiple operation at once on multi core processor
